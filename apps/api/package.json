@@ -2,6 +2,7 @@
   "name": "website-builder-api",
   "private": true,
   "type": "module",
+  "packageManager": "pnpm@10.34.1",
   "scripts": {
     "dev": "node --watch src/index.ts",
     "start": "node src/index.ts",
