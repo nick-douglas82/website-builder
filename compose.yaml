@@ -6,6 +6,7 @@ services:
       - '4000:3000'
     environment:
       MONGODB_URI: mongodb://mongo:27017
+      CI: 'true'
     depends_on:
       mongo:
         condition: service_healthy
